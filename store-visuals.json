@@ -4,23 +4,75 @@
   "stores": {
     "トワーズ西八店": {
       "priority": "A",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-nishihachi.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/nishihachi.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2022/10/hall_list_05-1.jpg",
+      "sha256": "d98c3530d8a22e7d38d4ce25545bc77910b891fe4d6e97fdfef6c97b9496dd1f"
     },
     "トワーズ四谷店": {
       "priority": "A",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-yotsuya.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/yotsuya.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_04.jpg",
+      "sha256": "4085e51aa62a736eaf3f3ee9a824a8f3fef50a6b1c53eb216420f2470e4fa2cc"
     },
     "トワーズ相模原店": {
       "priority": "A",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-sagamihara.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/sagamihara.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_19.jpg",
+      "sha256": "c3db8e2af44a7c62da62427ed9c7093dfde1a8de013d1517736f998a6f1d933c"
     },
     "トワーズ麻溝台店": {
       "priority": "A",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-asamizodai.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/asamizodai.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_27.jpg",
+      "sha256": "f0ba9f208e5ceca8143c9c8fcb662132bd3543b781daeadacfafbaf5cb4b69c1"
     },
     "Eスペース600空港店": {
       "priority": "A",
@@ -39,18 +91,57 @@
     },
     "トワーズ叶谷店": {
       "priority": "B",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-kanouya.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/kanouya.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2022/10/hall_list_16-1.jpg",
+      "sha256": "547ea5f6d62cd7214d3e9f940888f200cecfedfc6da37156a7811a0ba91e5568"
     },
     "トワーズ厚木店": {
       "priority": "B",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-atsugi.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/atsugi.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_22.jpg",
+      "sha256": "c186bbfb83fad08cdc3d514cc7270c6fcb5c2fb00390cb51313f6cea0882eb7f"
     },
     "トワーズ大和深見店1120": {
       "priority": "B",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-yamatofukami.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/yamatofukami.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_36.jpg",
+      "sha256": "8efdd0fd224d4c225dcda732a6ae711c18f2d9ece8c1b76255e0fc79aafdcdb3"
     },
     "プレイランド平和大治店": {
       "priority": "B",
@@ -59,13 +150,39 @@
     },
     "トワーズ大和店": {
       "priority": "B",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-yamato.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/yamato.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_25.jpg",
+      "sha256": "b87752daaccf727480b0384fbad21a522a1e07e8ec559d6010575550006a4dc1"
     },
     "トワーズ藤沢店": {
       "priority": "B",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-towars-fujisawa.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://www.towars.com/hall_list/fujisawa.html",
+      "credit": "トワーズ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 300,
+      "height": 225,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://www.towars.com/wp-content/uploads/2016/08/hall_list_30.jpg",
+      "sha256": "0ee49a6306e0fc9782af55fc650211449aef6e953d151e0da4499e0f6aa7f346"
     },
     "オーパス666延岡店": {
       "priority": "C",
@@ -92,8 +209,21 @@
     },
     "アムズガーデンうるま店": {
       "priority": "C",
-      "image": "",
-      "status": "素材待ち"
+      "image": "./assets/store-ams-uruma.webp",
+      "status": "公開可",
+      "rights": "許可済",
+      "scope": [
+        "web"
+      ],
+      "sourceType": "店舗公式",
+      "sourceUrl": "https://ams-groups.co.jp/business/amusement/",
+      "credit": "アムズグループ公式サイト",
+      "kind": "店舗外観画像",
+      "width": 527,
+      "height": 395,
+      "permissionBasis": "公式店舗画像の使用可・掲載了承取得済み（ユーザー申告、2026-11-28）。",
+      "sourceImageUrl": "https://ams-groups.co.jp/wp-content/uploads/2025/01/pachinko_uruma.jpg",
+      "sha256": "033544423fcb84db1be34ed1ea12753b1acf2fe46c31ba0f47bd3b20446c068d"
     },
     "オメガ寺町": {
       "priority": "C",
