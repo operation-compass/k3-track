@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "auditedOn": "2026/11/26",
+  "auditedOn": "2026/11/28",
   "description": "K3企画の開催告知日と同日の店舗全体データ。K3取材班の公式結果・指定対象台の成果ではない。",
   "items": [
     {
@@ -12,14 +12,14 @@
       "totalDiff": 40360,
       "avgDiff": 144,
       "avgGames": 3386,
-      "winRate": null,
-      "unitCount": null,
+      "winRate": "102/280（36.4%）",
+      "unitCount": 280,
       "source": "みんレポ",
-      "sourceUrl": "https://min-repo.com/tag/%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BE%E3%83%BC%E3%83%B3%E5%A7%AA%E6%B5%9C/",
+      "sourceUrl": "https://min-repo.com/3488101/",
       "verification": "K3公式結果未確認",
       "publishClass": "参考公開可",
       "note": "11/23みんレポ+40,360枚。別媒体スロナビは同日+34,761枚で差+5,599枚。出典を区別し、K3取材公式結果には換算しない。",
-      "collectedOn": "2026/11/26"
+      "collectedOn": "2026/11/28"
     },
     {
       "id": "VR-20261113-01",
