@@ -1,4 +1,4 @@
-name: Read-only production exterior image verification
+name: Read-only production store browser verification
 on:
   push:
     branches:
@@ -10,9 +10,9 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 6
     steps:
-      - name: Verify live site, exact registry entry and image bytes
+      - name: Verify live build and original image
         run: |
           set -euo pipefail
           base=https://k3-track.occompass-info.workers.dev
@@ -21,23 +21,67 @@ jobs:
           for f in browse.html store.html app.js store.js store-visuals.json assets/store-opus-nobeoka.jpg; do
             out="${f##*/}"
             curl --fail --location --max-time 20 --proto '=https' --proto-redir '=https' -D "$out.headers" -o "$out" "$base/$f"
-            echo "$f : $(wc -c < "$out") bytes"
           done
-          grep -i '^x-k3-build:' store.html.headers
-          grep -F 'store-visual-first-20261128-12' store.html.headers
+          grep -i '^x-k3-build: store-visual-cache-20261128-13' store.html.headers
           echo '0c6ffacc4edda3d321133d66bbccae6ed0801c89148191cc43bd7b4d9c1ce5bd  store-opus-nobeoka.jpg' | sha256sum -c
-          test "$(file -b --mime-type store-opus-nobeoka.jpg)" = image/jpeg
-          node - <<'JS'
-          const fs=require('fs'), assert=require('assert');
-          const r=JSON.parse(fs.readFileSync('store-visuals.json','utf8'));
-          const name='オーパス666延岡店';
-          for(const path of ['app.js','store.js']){
-            const s=fs.readFileSync(path,'utf8');
-            const gate=new Function(s.match(/function approvedStoreVisual[\s\S]*?\n}/)[0]+';return approvedStoreVisual')();
-            assert.equal(gate(name,r).image,'./assets/store-opus-nobeoka.jpg');
-            assert.deepEqual(Object.keys(r.stores).filter(n=>gate(n,r)),[name]);
-          }
-          assert(fs.readFileSync('browse.html','utf8').includes('app.js?v=store-visual-first-20261128-12'));
-          assert(fs.readFileSync('store.html','utf8').includes('store.js?v=store-visual-first-20261128-12'));
-          console.log('LIVE_REGISTRY_AND_ASSET_OK; browser rendering not tested');
+          grep -F 'app.js?v=store-visual-cache-20261128-13' browse.html
+          grep -F 'store.js?v=store-visual-cache-20261128-13' store.html
+      - name: Install browser test dependencies
+        run: |
+          mkdir -p /tmp/k3-browser
+          cd /tmp/k3-browser
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund playwright@1.51.1
+          npx playwright install chromium --with-deps
+      - name: Verify rendered image on mobile and desktop
+        run: |
+          cd /tmp/k3-browser
+          mkdir -p /tmp/k3-screenshots
+          cat > check.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try {
+              const base='https://k3-track.occompass-info.workers.dev/';
+              const name='オーパス666延岡店';
+              for(const [label,width,height] of [['mobile',390,844],['desktop',1280,900]]){
+                const page=await browser.newPage({viewport:{width,height}});
+                const errors=[];
+                page.on('pageerror',e=>errors.push(e.message));
+                await page.goto(base+'browse.html#stores',{waitUntil:'domcontentloaded',timeout:30000});
+                const row=page.locator('a.store-row').filter({hasText:name});
+                await row.waitFor({state:'visible',timeout:20000});
+                await row.scrollIntoViewIfNeeded();
+                const thumb=row.locator('img');
+                await thumb.waitFor({state:'visible'});
+                await page.waitForFunction(()=>[...document.querySelectorAll('a.store-row img')].some(i=>i.complete&&i.naturalWidth>0&&i.src.includes('store-opus-nobeoka.jpg')));
+                assert.equal(await row.locator('img').count(),1);
+                assert.equal(await page.locator('a.store-row img').count(),1);
+                assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+                await page.screenshot({path:'/tmp/k3-screenshots/'+label+'-browse.png'});
+                await page.goto(base+'store.html?name='+encodeURIComponent(name),{waitUntil:'domcontentloaded',timeout:30000});
+                const img=page.locator('#storeVisual img');
+                await img.waitFor({state:'visible',timeout:20000});
+                await page.waitForFunction(()=>{const i=document.querySelector('#storeVisual img');return i&&i.complete&&i.naturalWidth===720&&i.naturalHeight===481;});
+                assert.match(await img.getAttribute('src'),/store-opus-nobeoka\.jpg$/);
+                assert.match(await page.locator('#storeVisual').innerText(),/株式会社OPUS/);
+                assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+                await img.scrollIntoViewIfNeeded();
+                await page.screenshot({path:'/tmp/k3-screenshots/'+label+'-store.png'});
+                assert.deepEqual(errors,[]);
+                console.log('RENDER_OK',label,width,height,'one correct image, operator credit, no horizontal overflow, no page errors');
+                await page.close();
+              }
+            } finally {await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1);});
           JS
+          node check.cjs
+      - name: Save verification screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k3-store-render-verification
+          path: /tmp/k3-screenshots/*.png
+          retention-days: 1
+          if-no-files-found: ignore
