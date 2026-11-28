@@ -326,6 +326,24 @@
       "publishClass": "参考公開可",
       "note": "営業日11/3。みんレポ総+39,670/平均+142/平均4795G/115/280。既存スロナビVR-20261103-01は総+33,917/平均+121/平均4585G/115/280で差5,753枚。集計差未解明のため媒体別表示。K3公式最終結果ではない。",
       "collectedOn": "2026/11/26"
+    },
+    {
+      "id": "VR-20261126-01",
+      "date": "2026/11/26",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材（同日月間告知）",
+      "dataScope": "店舗全体",
+      "totalDiff": null,
+      "avgDiff": null,
+      "avgGames": 3282,
+      "winRate": null,
+      "unitCount": null,
+      "source": "みんレポ",
+      "sourceUrl": "https://min-repo.com/tag/%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BE%E3%83%BC%E3%83%B3%E5%A7%AA%E6%B5%9C/",
+      "verification": "K3公式結果未確認",
+      "publishClass": "参考公開可",
+      "note": "11/26の店舗全体スロット営業後データは平均G3,282のみ確認。総差枚・平均差枚・勝率は未掲載のため空欄。K3取材当日実施・公式最終結果は未確認。",
+      "collectedOn": "2026/11/28"
     }
   ]
 }
