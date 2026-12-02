@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "auditedOn": "2026/11/28",
+  "auditedOn": "2026/12/02",
   "description": "K3企画の開催告知日と同日の店舗全体データ。K3取材班の公式結果・指定対象台の成果ではない。",
   "items": [
     {
@@ -336,14 +336,32 @@
       "totalDiff": null,
       "avgDiff": null,
       "avgGames": 3282,
-      "winRate": null,
-      "unitCount": null,
+      "winRate": "86/280（30.7%）",
+      "unitCount": 280,
       "source": "みんレポ",
       "sourceUrl": "https://min-repo.com/tag/%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BE%E3%83%BC%E3%83%B3%E5%A7%AA%E6%B5%9C/",
       "verification": "K3公式結果未確認",
       "publishClass": "参考公開可",
-      "note": "11/26の店舗全体スロット営業後データは平均G3,282のみ確認。総差枚・平均差枚・勝率は未掲載のため空欄。K3取材当日実施・公式最終結果は未確認。",
+      "note": "11/26営業日、11/27掲載のみんレポ（みんパチ転載 https://minpachi.com/zone-meinohama/?tab_open=2）で平均3,282G、86/280台を確認。総差枚・平均差枚未掲載。K3実施・公式最終結果未確認。",
       "collectedOn": "2026/11/28"
+    },
+    {
+      "id": "VR-20261129-01",
+      "date": "2026/11/29",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材（同日月間告知）",
+      "dataScope": "店舗全体",
+      "totalDiff": 21040,
+      "avgDiff": 75,
+      "avgGames": 4555,
+      "winRate": "113/280（40.4%）",
+      "unitCount": 280,
+      "source": "みんレポ（みんパチ転載）",
+      "sourceUrl": "https://minpachi.com/zone-meinohama/",
+      "verification": "K3公式結果未確認",
+      "publishClass": "参考公開可",
+      "note": "11/30 00:52掲載、対象営業日11/29、スロット。勝率40.4%は113/280から算出。K3実施・公式結果未確認。",
+      "collectedOn": "2026/12/02"
     }
   ]
 }
