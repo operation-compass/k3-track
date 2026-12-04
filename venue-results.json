@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "auditedOn": "2026/12/02",
+  "auditedOn": "2026/12/04",
   "description": "K3企画の開催告知日と同日の店舗全体データ。K3取材班の公式結果・指定対象台の成果ではない。",
   "items": [
     {
@@ -362,6 +362,24 @@
       "publishClass": "参考公開可",
       "note": "11/30 00:52掲載、対象営業日11/29、スロット。勝率40.4%は113/280から算出。K3実施・公式結果未確認。",
       "collectedOn": "2026/12/02"
+    },
+    {
+      "id": "VR-20261203-01",
+      "date": "2026/12/03",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材（確定予定と同日）",
+      "dataScope": "店舗全体",
+      "totalDiff": 26690,
+      "avgDiff": 95,
+      "avgGames": 6131,
+      "winRate": "",
+      "unitCount": null,
+      "source": "みんレポ",
+      "sourceUrl": "https://min-repo.com/tag/%E3%83%91%E3%83%BC%E3%83%A9%E3%83%BC%E3%82%BE%E3%83%BC%E3%83%B3%E5%A7%AA%E6%B5%9C/",
+      "verification": "K3公式結果未確認",
+      "publishClass": "参考公開可",
+      "note": "12/3営業後の店舗全体集計。DMMの同日告知および運営者確定予定と照合。実施確認・K3公式最終結果とは区別。勝率・対象台数は未確認。",
+      "collectedOn": "2026/12/04"
     }
   ]
 }
