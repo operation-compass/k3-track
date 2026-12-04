@@ -376,7 +376,7 @@ Promise.all([
   fetch('./data.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(new Error('data fetch failed'))),
   fetch('./assets.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),
   fetch('./result-data.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({})),
-  document.getElementById('venueResultsList')?fetch('./venue-results.json',{cache:'no-store'}).then(r=>r.ok?r.json():({items:[]})).catch(()=>({items:[]})):Promise.resolve({items:[]}),
+  (document.getElementById('venueResultsList')||document.getElementById('featuredResult'))?fetch('./venue-results.json',{cache:'no-store'}).then(r=>r.ok?r.json():({items:[]})).catch(()=>({items:[]})):Promise.resolve({items:[]}),
   document.getElementById('fieldReportsList')?fetch('./field-reports.json',{cache:'no-store'}).then(r=>r.ok?r.json():({reports:[]})).catch(()=>({reports:[]})):Promise.resolve({reports:[]}),
   document.getElementById('machineResultsList')?fetch('./machine-results.json',{cache:'no-store'}).then(r=>r.ok?r.json():({items:[]})).catch(()=>({items:[]})):Promise.resolve({items:[]}),
   document.getElementById('storeList')?fetch('./store-visuals.json',{cache:'no-store'}).then(r=>r.ok?r.json():({stores:{}})).catch(()=>({stores:{}})):Promise.resolve({stores:{}})
@@ -397,7 +397,16 @@ Promise.all([
       const label=latest?latest+' が最新の掲載日':'公開結果なし';
       freshness.textContent='掲載結果：'+count+'件｜'+label+'。速報と最終結果は区別し、開催告知・店舗全体の参考値は含みません。';
     }
-    if(document.body.classList.contains('k3-compact')){renderCompactHome(todayItems,data.announcements||[],data.results||[],todayKey);}else{renderFeatured(data,todayKey);renderToday(todayItems);renderAnnouncementToday(data.announcements||[],todayKey,!todayItems.length);}
+    if(document.body.classList.contains('k3-compact')){renderCompactHome(todayItems,data.announcements||[],data.results||[],todayKey);
+      const latestVenue=(venueData.items||[]).filter(x=>x.publishClass==='参考公開可'&&x.date<=todayKey).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];
+      const resultPreview=document.getElementById('featuredResult');
+      if(resultPreview&&latestVenue&&String(latestVenue.date)>String((data.results||[])[0]?.date||'')){
+        const reference=document.createElement('a');
+        reference.className='k3-latest-link';
+        reference.href='./browse.html#venueResultsBlock';
+        reference.innerHTML='<div class="k3-result-summary"><small>'+esc(latestVenue.date)+'｜店舗全体の参考結果（K3公式結果未確認）</small><strong>'+esc(latestVenue.store)+'</strong><span>営業後データを見る →</span></div>';
+        resultPreview.prepend(reference);
+      }}else{renderFeatured(data,todayKey);renderToday(todayItems);renderAnnouncementToday(data.announcements||[],todayKey,!todayItems.length);}
     renderSchedule([...(data.today||[]),...(data.schedule||[])],todayKey);
     renderMonthlyAnnouncements(data.announcements||[],todayKey);
     renderResult(data.results);
