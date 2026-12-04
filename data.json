@@ -1,7 +1,394 @@
 {
   "updated_at": "2026-12-04T10:25:00Z",
-  "today": [],
-  "schedule": [],
+  "today": [
+    {
+      "id": "EV-20261204-D02",
+      "date": "2026/12/04",
+      "label": "12/04",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "EV-20261203-D01",
+      "date": "2026/12/03",
+      "label": "12/03",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261204-D02",
+      "date": "2026/12/04",
+      "label": "12/04",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261205-D03",
+      "date": "2026/12/05",
+      "label": "12/05",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261206-D04",
+      "date": "2026/12/06",
+      "label": "12/06",
+      "store": "トワーズ相模原店",
+      "event": "クロウ・スコープ取材",
+      "area": "神奈川",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261206-D05",
+      "date": "2026/12/06",
+      "label": "12/06",
+      "store": "トワーズ大和店",
+      "event": "クロウ・スコープ取材",
+      "area": "神奈川",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261206-D06",
+      "date": "2026/12/06",
+      "label": "12/06",
+      "store": "トワーズ藤沢店",
+      "event": "クロウ・スコープ取材",
+      "area": "神奈川",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261206-D07",
+      "date": "2026/12/06",
+      "label": "12/06",
+      "store": "トワーズ麻溝台店",
+      "event": "クロウ・スコープ取材",
+      "area": "神奈川",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261206-D08",
+      "date": "2026/12/06",
+      "label": "12/06",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261208-D09",
+      "date": "2026/12/08",
+      "label": "12/08",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261208-D10",
+      "date": "2026/12/08",
+      "label": "12/08",
+      "store": "トワーズ叶谷店",
+      "event": "三華繚乱取材",
+      "area": "東京",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261208-D11",
+      "date": "2026/12/08",
+      "label": "12/08",
+      "store": "トワーズ四谷店",
+      "event": "三華繚乱取材",
+      "area": "東京",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261208-D12",
+      "date": "2026/12/08",
+      "label": "12/08",
+      "store": "トワーズ西八店",
+      "event": "三華繚乱取材",
+      "area": "東京",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261209-D13",
+      "date": "2026/12/09",
+      "label": "12/09",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261212-D14",
+      "date": "2026/12/12",
+      "label": "12/12",
+      "store": "Eスペース600空港店",
+      "event": "双翼乱舞取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261212-D15",
+      "date": "2026/12/12",
+      "label": "12/12",
+      "store": "アウトバーンブリッツ",
+      "event": "双翼乱舞取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261212-D16",
+      "date": "2026/12/12",
+      "label": "12/12",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261213-D17",
+      "date": "2026/12/13",
+      "label": "12/13",
+      "store": "トワーズ厚木店",
+      "event": "クロウ・スコープ取材",
+      "area": "神奈川",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261213-D18",
+      "date": "2026/12/13",
+      "label": "12/13",
+      "store": "トワーズ大和深見店1120",
+      "event": "クロウ・スコープ取材",
+      "area": "神奈川",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261213-D19",
+      "date": "2026/12/13",
+      "label": "12/13",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261214-D20",
+      "date": "2026/12/14",
+      "label": "12/14",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261214-D21",
+      "date": "2026/12/14",
+      "label": "12/14",
+      "store": "アムズガーデン国場店",
+      "event": "お前の席ねぇから！",
+      "area": "沖縄",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261216-D22",
+      "date": "2026/12/16",
+      "label": "12/16",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261218-D23",
+      "date": "2026/12/18",
+      "label": "12/18",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261218-D24",
+      "date": "2026/12/18",
+      "label": "12/18",
+      "store": "アムズガーデンうるま店",
+      "event": "お前の席ねぇから！",
+      "area": "沖縄",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261219-D25",
+      "date": "2026/12/19",
+      "label": "12/19",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261220-D26",
+      "date": "2026/12/20",
+      "label": "12/20",
+      "store": "トワーズ叶谷店",
+      "event": "クロウ・スコープ取材",
+      "area": "東京",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261223-D27",
+      "date": "2026/12/23",
+      "label": "12/23",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261224-D28",
+      "date": "2026/12/24",
+      "label": "12/24",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261226-D29",
+      "date": "2026/12/26",
+      "label": "12/26",
+      "store": "トワーズ西八店",
+      "event": "クロウ・スコープ取材",
+      "area": "東京",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261226-D30",
+      "date": "2026/12/26",
+      "label": "12/26",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261227-D31",
+      "date": "2026/12/27",
+      "label": "12/27",
+      "store": "トワーズ四谷店",
+      "event": "クロウ・スコープ取材",
+      "area": "東京",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261228-D32",
+      "date": "2026/12/28",
+      "label": "12/28",
+      "store": "アウトバーンブリッツ",
+      "event": "非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261229-D33",
+      "date": "2026/12/29",
+      "label": "12/29",
+      "store": "パーラーゾーン姪浜店",
+      "event": "ZONE×非公式K3独自取材",
+      "area": "福岡",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    },
+    {
+      "id": "EV-20261230-D34",
+      "date": "2026/12/30",
+      "label": "12/30",
+      "store": "ジャンボおもろ店",
+      "event": "非公式K3 実践来店",
+      "area": "沖縄",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "note": "開催予定確定。実施・結果は別途確認。"
+    }
+  ],
   "results": [
     {
       "id": "RS-20261010-01",
@@ -760,374 +1147,374 @@
       "date": "2026/12/03",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-02",
       "date": "2026/12/04",
       "store": "アウトバーンブリッツ",
       "event": "非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×XXX",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-03",
       "date": "2026/12/05",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-04",
       "date": "2026/12/06",
       "store": "トワーズ相模原店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-05",
       "date": "2026/12/06",
       "store": "トワーズ大和店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-06",
       "date": "2026/12/06",
       "store": "トワーズ藤沢店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-07",
       "date": "2026/12/06",
       "store": "トワーズ麻溝台店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-08",
       "date": "2026/12/06",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-09",
       "date": "2026/12/08",
       "store": "アウトバーンブリッツ",
       "event": "非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×XXX",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-10",
       "date": "2026/12/08",
       "store": "トワーズ叶谷店",
       "event": "三華繚乱取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "三華繚乱",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-11",
       "date": "2026/12/08",
       "store": "トワーズ四谷店",
       "event": "三華繚乱取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "三華繚乱",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-12",
       "date": "2026/12/08",
       "store": "トワーズ西八店",
       "event": "三華繚乱取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "三華繚乱",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-13",
       "date": "2026/12/09",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-14",
       "date": "2026/12/12",
       "store": "Eスペース600空港店",
       "event": "双翼乱舞取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "双翼乱舞",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-15",
       "date": "2026/12/12",
       "store": "アウトバーンブリッツ",
       "event": "双翼乱舞取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "双翼乱舞",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-16",
       "date": "2026/12/12",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-17",
       "date": "2026/12/13",
       "store": "トワーズ厚木店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-18",
       "date": "2026/12/13",
       "store": "トワーズ大和深見店1120",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-19",
       "date": "2026/12/13",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-20",
       "date": "2026/12/14",
       "store": "アウトバーンブリッツ",
       "event": "非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×XXX",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-21",
       "date": "2026/12/14",
       "store": "アムズガーデン国場店",
       "event": "お前の席ねぇから！",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "お前の席ねぇから",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-22",
       "date": "2026/12/16",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-23",
       "date": "2026/12/18",
       "store": "アウトバーンブリッツ",
       "event": "非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×XXX",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-24",
       "date": "2026/12/18",
       "store": "アムズガーデンうるま店",
       "event": "お前の席ねぇから！",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "お前の席ねぇから",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-25",
       "date": "2026/12/19",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-26",
       "date": "2026/12/20",
       "store": "トワーズ叶谷店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-27",
       "date": "2026/12/23",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-28",
       "date": "2026/12/24",
       "store": "アウトバーンブリッツ",
       "event": "非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×XXX",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-29",
       "date": "2026/12/26",
       "store": "トワーズ西八店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-30",
       "date": "2026/12/26",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-31",
       "date": "2026/12/27",
       "store": "トワーズ四谷店",
       "event": "クロウ・スコープ取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "CROW-SCOPE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-32",
       "date": "2026/12/28",
       "store": "アウトバーンブリッツ",
       "event": "非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×XXX",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-33",
       "date": "2026/12/29",
       "store": "パーラーゾーン姪浜店",
       "event": "ZONE×非公式K3独自取材",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "K3×ZONE",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     },
     {
       "id": "ANN-202612-34",
       "date": "2026/12/30",
       "store": "ジャンボおもろ店",
       "event": "非公式K3 実践来店",
-      "status": "月間告知・実施未確認",
-      "sourceUrl": "https://note.com/supervisor__k/n/n77c0fa28086d",
-      "sourceNote": "提供画像（K3本人X @k_777_3）＋K会長12月2日月間告知一致",
+      "status": "開催予定確定",
+      "sourceUrl": "https://x.com/k_777_3",
+      "sourceNote": "K3本人告知画像・運営者確認",
       "category": "来店",
-      "note": "月間事前告知。開催実績・確定結果ではありません。"
+      "note": "開催予定確定。実施・最終結果は別途確認。"
     }
   ]
 }
