@@ -167,7 +167,7 @@ function renderMonthlyAnnouncements(items=[],todayKey=''){
   if(!rows.length) return;
   const upcoming=rows.filter(x=>x.date>=todayKey);
   const past=rows.filter(x=>x.date<todayKey).reverse();
-  const renderOne=x=>'<article class="event-card"><div class="event-card__meta"><span class="chip">告知・開催確認待ち</span><time>'+esc(x.date)+'</time></div>'+
+  const renderOne=x=>'<article class="event-card"><div class="event-card__meta"><span class="chip">'+esc(x.status==='開催予定確定'?'開催予定確定':'告知・開催確認待ち')+'</span><time>'+esc(x.date)+'</time></div>'+
     '<h3>'+esc(x.store)+'</h3><p class="event-name">'+esc(x.event)+'</p>'+
     '<p class="event-note">'+esc(x.note||'日程の事前告知。実施済みを意味しません。')+'</p>'+
     '<a class="source-link" href="'+esc(x.sourceUrl||'#')+'" target="_blank" rel="noopener noreferrer">情報元を見る →</a></article>';
